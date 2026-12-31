@@ -8,7 +8,7 @@ Rootless scratch packaging of exact official Pocket ID 3\.5\.0 release binaries\
 **Source recipe only. No published HHF image is claimed by this documentation.**
 
 Test results below apply only to the reviewed recipe commit, not to a later build or release.
-Reviewed recipe: [`848480e92bdcf7889545a6c31407535e02ee3294`](https://github.com/hhftechnology/hhf-image-pocket-id/tree/848480e92bdcf7889545a6c31407535e02ee3294).
+Reviewed recipe: [`6491b21f859442cd0f7428ecf628b95cd9a2f6ed`](https://github.com/hhftechnology/hhf-image-pocket-id/tree/6491b21f859442cd0f7428ecf628b95cd9a2f6ed).
 
 ## Provenance and license
 
@@ -37,7 +37,7 @@ Reviewed recipe: [`848480e92bdcf7889545a6c31407535e02ee3294`](https://github.com
 Use a native machine matching the selected platform. Keep this documentation checkout (including any generated Compose file) and create a separate worktree at the exact reviewed recipe commit. These commands build/test a local candidate; they do not publish it.
 
 ```sh
-git worktree add --detach ../hhf-image-pocket-id-reviewed 848480e92bdcf7889545a6c31407535e02ee3294
+git worktree add --detach ../hhf-image-pocket-id-reviewed 6491b21f859442cd0f7428ecf628b95cd9a2f6ed
 ```
 
 **default:**
@@ -54,7 +54,9 @@ git worktree add --detach ../hhf-image-pocket-id-reviewed 848480e92bdcf7889545a6
 
 - **PASS** — Staged native AMD64 runtime scope: Limited local AMD64 pass: startup with read\-only root, SQLite migration, OIDC discovery, health and persisted restart\. No actual passkey enrollment, token issuance, PostgreSQL or multi\-replica authentication verified\.
 - **PASS** — Additional private AMD64 negative\-auth regression: Exact normalized candidate at previous source\+docs commit 4cf6147da5914ebf3c6618f22400db329cc4cc91, image config db8aa3df310d60745ba4b004a96eaa3897484a4eada81f7a17a326e591f60089\. Correct issuer and entire public JWK set preserved after restart; four anonymous protected API requests, invalid bearer and unknown\-client code exchange all 401 before and after restart\. Regression is now in the native smoke suite; full positive passkey/token issuance and multi\-replica tests still HOLD\.
-- **PENDING** — Hosted exact native runtime and vulnerability gate: No hosted evidence yet; release held until all licensing, security, signing, registry, native proof and publication authorization gates clear\.
+- **PASS** — [Hosted native AMD64 and ARM64 runtime acceptance](https://github.com/hhftechnology/hhf-image-pocket-id/actions/runs/52944413831): Exact source recipe 6491b21f859442cd0f7428ecf628b95cd9a2f6ed: Native AMD64 and ARM64 real startup, SQLite and persistent restart, issuer and full public JWK set persisted, four anonymous protected APIs 401, invalid bearer and unknown client exchange 401 before and after restart\. Full positive passkeys, token issuance and PostgreSQL/multi\-replica auth were not tested\.
+- **PASS** — [Hosted exact\-image SBOM and strict vulnerability gate](https://github.com/hhftechnology/hhf-image-pocket-id/actions/runs/52944413831): Both strict exact\-image scans passed: 174 SBOM packages each, one Medium CVE\-2026\-150704 Gin v1\.12\.0, zero High/Critical/Unknown or ignored\. Not release clearance: positive auth/passkeys/token issuance and licensing gates remain held\.
+- **HOLD** — Release approval and redistribution: Native AMD64 and ARM64 expanded negative\-authentication, issuer and signing\-key persistence smoke passed; strict scan passed with one Medium Gin CVE\. Full positive passkey/token issuance, PostgreSQL/multi\-replica authorization, bundled license completeness and all release gates remain held\.
 
 ## Runtime interface
 
@@ -90,7 +92,7 @@ The optional build section is for local development builds, not proof of the exa
 Ports bind to loopback only. Provide required environment values securely in your shell; do not commit them.
 This example reflects the reviewed test settings, not production acceptance.
 
-**Runtime coverage:** Staged local AMD64 runtime smoke used a read\-only root, no new privileges, no capabilities, tmpfs and persistent named volume; generated Compose config checked separately\. Host mapping and actual Compose runtime must be validated; no published image\.
+**Runtime coverage:** Exact hosted dual\-native container smoke and prior constrained local evidence passed; generated Compose config passed using synthetic operator values\. Standalone Compose runtime, external host mapping and production configuration remain unverified\.
 
 ```sh
 # Run from this documentation checkout, not the detached worktree.

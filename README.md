@@ -8,7 +8,7 @@ Rootless scratch packaging of exact official Pocket ID 3\.5\.0 release binaries\
 **Source recipe only. No published HHF image is claimed by this documentation.**
 
 Test results below apply only to the reviewed recipe commit, not to a later build or release.
-Reviewed recipe: [`6efcad3cc6236bf141e58d57b28ed0287ce6b298`](https://github.com/hhftechnology/hhf-image-pocket-id/tree/6efcad3cc6236bf141e58d57b28ed0287ce6b298).
+Reviewed recipe: [`848480e92bdcf7889545a6c31407535e02ee3294`](https://github.com/hhftechnology/hhf-image-pocket-id/tree/848480e92bdcf7889545a6c31407535e02ee3294).
 
 ## Provenance and license
 
@@ -37,7 +37,7 @@ Reviewed recipe: [`6efcad3cc6236bf141e58d57b28ed0287ce6b298`](https://github.com
 Use a native machine matching the selected platform. Keep this documentation checkout (including any generated Compose file) and create a separate worktree at the exact reviewed recipe commit. These commands build/test a local candidate; they do not publish it.
 
 ```sh
-git worktree add --detach ../hhf-image-pocket-id-reviewed 6efcad3cc6236bf141e58d57b28ed0287ce6b298
+git worktree add --detach ../hhf-image-pocket-id-reviewed 848480e92bdcf7889545a6c31407535e02ee3294
 ```
 
 **default:**
@@ -53,6 +53,7 @@ git worktree add --detach ../hhf-image-pocket-id-reviewed 6efcad3cc6236bf141e58d
 ## Verification evidence
 
 - **PASS** — Staged native AMD64 runtime scope: Limited local AMD64 pass: startup with read\-only root, SQLite migration, OIDC discovery, health and persisted restart\. No actual passkey enrollment, token issuance, PostgreSQL or multi\-replica authentication verified\.
+- **PASS** — Additional private AMD64 negative\-auth regression: Exact normalized candidate at previous source\+docs commit 4cf6147da5914ebf3c6618f22400db329cc4cc91, image config db8aa3df310d60745ba4b004a96eaa3897484a4eada81f7a17a326e591f60089\. Correct issuer and entire public JWK set preserved after restart; four anonymous protected API requests, invalid bearer and unknown\-client code exchange all 401 before and after restart\. Regression is now in the native smoke suite; full positive passkey/token issuance and multi\-replica tests still HOLD\.
 - **PENDING** — Hosted exact native runtime and vulnerability gate: No hosted evidence yet; release held until all licensing, security, signing, registry, native proof and publication authorization gates clear\.
 
 ## Runtime interface

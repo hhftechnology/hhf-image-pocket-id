@@ -53,5 +53,12 @@
     "PROVENANCE.md text newline normalization and reference evidence location correction",
     "tests/smoke.sh text newline normalization"
   ],
-  "publishable": false
+  "publishable": false,
+  "additional_regression": {
+    "test": "tests/auth_negative.py",
+    "test_sha256": "bf302aebdc20c931926d7b1954f0ff154441788fe5f8acfa956c4fa869927c06",
+    "staged_smoke_normalized_sha256": "e4c1f42282416190c190bd7e28dc56f6f0bb2f40f05ca3528c87a6a78806a9e2",
+    "extended_smoke_sha256": "bc95f1410a3326acd349aa7305ac9eb97928f0b3ca42ae798401e680945f3de3",
+    "scope": "Additional private negative-authenticated requests and exact public JWKS persistence before/after restart; no upstream artifact or runtime code changed. Original staged smoke prefix preserved."
+  }
 }

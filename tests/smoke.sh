@@ -19,3 +19,9 @@ docker start "$id" >/dev/null
 wait_http http://127.0.0.1:1411/.well-known/openid-configuration 'pocket-test.invalid'
 docker exec "$id" /usr/local/bin/pocket-id healthcheck
 echo 'PASS Pocket ID basic OIDC discovery and restart; full passkey/token/PostgreSQL acceptance remains HOLD.'
+
+# Independent additional regression; original staged smoke above unchanged.
+cleanup
+id=""
+volume=""
+python3 -B tests/auth_negative.py "$image"

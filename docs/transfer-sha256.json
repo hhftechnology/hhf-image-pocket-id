@@ -1,0 +1,57 @@
+{
+  "central_commit": "45ffe4bd6dfc936a036b34fe0e9000c7ac07bd73",
+  "staged_recipe_metadata_sha256": null,
+  "recipe_payload_sha256": {
+    ".dockerignore": "39effa8d0b184940a5fd1b63ec8999e02650449ace8096b99454db7fa9175ebf",
+    "arch.dockerfile": "8ee139afaedcb6847f5a324b103aae8da198a40328c8931281b338a44bd369df",
+    "build/health.go": "2d8f636961b0e035ad52f8683462e3468c8f11ed2dbded32fd306a6791f26553",
+    "docs/baseline/arch.dockerfile.txt": "a5101807ef86270f8fe9060a7778254021c5cc57705ef7f26bd7c26c88dcd3a8",
+    "docs/baseline/compose.yml.txt": "546e0c7640ab630d8c5c007f70d7a814b8f6d470d91fa54d84d319a98a22cb99",
+    "docs/baseline/org.build.yml.txt": "85f683e0f811ff017297922631b33e721325f16f350a2dd5ca31bc6ddd5ff805",
+    "docs/baseline/org.container.yml.txt": "889e8cfb733b8b232e6cc4faf7169c22cd4cbdbfa6ce5891b06adfef13557ef8",
+    "docs/baseline/org.readme.yml.txt": "8f5cbb36121a85d3f36344ae4f2b2561f46deaa09f5f4397a0e3a58190717830",
+    "docs/baseline/org.update.yml.txt": "0a7767bb53f67b964f4476ea8f8ab4668d88ff42699a293b50bc83b1d6ca792d",
+    "docs/baseline/org.version.yml.txt": "2efea55f256599f5e488597cdac38ae7839cf08293c792e2eb715714142e2d6e",
+    "docs/baseline/run.yml.txt": "9d433730f7b34d49cb65fa261d391a19dbb3584c2de0f0621d896ddd7f20c6e7",
+    "docs/baseline/tags.yml.txt": "25eaf4a38966c51e258cf9fbb4cbb80c789263bdeaa92ad4ebaec007f9e6809f",
+    "LICENSE": "bf61f6c9b57ec6f6c6c20d606ad6a103696417b2b7ab172a69802dc6a85e7829",
+    "licenses/upstream": "c4822dc23fddabd9aef6cd1b1e5dfe307cbc36dc0f1d662e82d58ebc886d9d0f",
+    "NOTICE": "bb307b3fb3c15804c9c7015addb606932ef65f165f59a046fd667af6b5162169",
+    "PROVENANCE.md": "bce8a161e11f3f4f0f4063f170b09a311c0ff55a006d1bbbb035095a1c24320a",
+    "README.md": "df8a35e7f262feaae2963c03b022eca4502162bb7a8e81f8802d12779bc45b3d",
+    "tests/smoke.sh": "cb6a3f1d5bbd238bc71759f8d9511afa4e2ab81978b9082418bea3c9ea33daef"
+  },
+  "copied_payload_sha256": {
+    "arch.dockerfile": "cd5c4ba187963c53e6c2d4b41bb90477e57d198e768a6ce385312dd1760e5b57",
+    "LICENSE": "f07c6d26fddbd0587b3532b5e6731ccf63fcd97496881318c5a221641472b586",
+    "NOTICE": "8c51d7ea2dd3c265c68242972c7a582f3c2bb38ff6ebc4de573a81ed727a475f",
+    "PROVENANCE.md": "911f478089f41dc53d9c292f3b2f6fc564555aed8df75f3908e850a1e43df1f2",
+    "build/health.go": "8e7ec75ac63b0e70b33366c66ac87cb0bb4235a558af62ddd3ae6337a663138b",
+    "licenses/pocket-id-upstream-LICENSE.txt": "c4822dc23fddabd9aef6cd1b1e5dfe307cbc36dc0f1d662e82d58ebc886d9d0f",
+    "licenses/upstream": "d24f1672a371a5eba977150f8b1a2a7ebdb8b17e753598b726445ac73a7d1c0a",
+    "tests/smoke.sh": "e4c1f42282416190c190bd7e28dc56f6f0bb2f40f05ca3528c87a6a78806a9e2"
+  },
+  "omitted_source_only": [
+    ".dockerignore",
+    "docs/baseline/arch.dockerfile.txt",
+    "docs/baseline/compose.yml.txt",
+    "docs/baseline/org.build.yml.txt",
+    "docs/baseline/org.container.yml.txt",
+    "docs/baseline/org.readme.yml.txt",
+    "docs/baseline/org.update.yml.txt",
+    "docs/baseline/org.version.yml.txt",
+    "docs/baseline/run.yml.txt",
+    "docs/baseline/tags.yml.txt",
+    "README.md"
+  ],
+  "normalized": [
+    "arch.dockerfile text newline normalization",
+    "build/health.go text newline normalization",
+    "LICENSE text newline normalization",
+    "licenses/upstream text newline normalization",
+    "NOTICE text newline normalization",
+    "PROVENANCE.md text newline normalization and reference evidence location correction",
+    "tests/smoke.sh text newline normalization"
+  ],
+  "publishable": false
+}
